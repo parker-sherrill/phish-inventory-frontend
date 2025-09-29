@@ -60,7 +60,7 @@ phish-inventory/
 ### **Backend** (Planned)
 - **Flask** Python web framework
 - **AWS** for cloud services
-- **Database** (TBD: PostgreSQL/MongoDB)
+- **DynamoDB** as database
 
 ## 🚀 Getting Started
 
